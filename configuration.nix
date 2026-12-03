@@ -252,7 +252,6 @@ in
     playerctl
     ffmpeg
     kdePackages.kdenlive
-    vesktop
     discord-ptb
     bitwarden-desktop
     gearlever
