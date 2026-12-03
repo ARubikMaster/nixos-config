@@ -118,6 +118,9 @@ in
     TERMINAL = "kitty";
   };
 
+  virtualisation.virtualbox.host.enable = true;
+  users.extraGroups.vboxusers.members = [ "gregory" ];
+
   # --- File Manager (Thunar) & Storage Services ---
   programs.thunar.enable = true;
   services.gvfs.enable = true;    # Mount, trash, and network support for Thunar
