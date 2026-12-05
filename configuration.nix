@@ -4,6 +4,11 @@ let
   unstable = import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/nixos-unstable.tar.gz") {
     config.allowUnfree = config.nixpkgs.config.allowUnfree;
   };
+
+  waynote-flake = import (builtins.fetchTarball "https://github.com/edolstra/flake-compat/archive/master.tar.gz") {
+    src = builtins.fetchTarball "https://github.com/mryll/waynote/archive/main.tar.gz";
+  };
+  waynote = waynote-flake.defaultNix.packages.${pkgs.system}.default;
 in
 {
   imports = [
@@ -227,6 +232,7 @@ in
     awww
     pywal
     bibata-cursors
+    waynote
 
     # Terminals, Editors & CLI Tools
     kitty
