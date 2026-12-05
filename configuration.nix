@@ -271,6 +271,7 @@ in
     nucleus
     proton-vpn
     thunderbird
+    librewolf
     thunar-archive-plugin
     gimp
     discordchatexporter-cli
