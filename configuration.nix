@@ -261,6 +261,7 @@ in
     playerctl
     ffmpeg
     kdePackages.kdenlive
+    vencord
     discord
     discord-ptb
     bitwarden-desktop
