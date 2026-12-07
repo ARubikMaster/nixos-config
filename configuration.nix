@@ -259,6 +259,7 @@ in
     # Media, Graphics & Desktop Apps
     (mpv.override { scripts = [ mpvScripts.mpris ]; })
     playerctl
+    gnome-maps
     ffmpeg
     kdePackages.kdenlive
     vencord
