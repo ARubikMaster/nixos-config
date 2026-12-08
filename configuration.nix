@@ -255,6 +255,7 @@ in
     p7zip
     tree
     android-tools
+    pomodoro
 
     # Media, Graphics & Desktop Apps
     (mpv.override { scripts = [ mpvScripts.mpris ]; })
